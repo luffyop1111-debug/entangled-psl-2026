@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Secrets (DO NOT REMOVE THESE)
+.env
+.env.local
+.env.*.local
+
+# Smart Contract Junk
+artifacts/
+cache/
+typechain-types/
+
+# Next.js / Frontend Build
+.next/
+out/
+dist/
+
+# System Junk
+.DS_Store
